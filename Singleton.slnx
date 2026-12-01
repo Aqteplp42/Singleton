@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Singleton/Singleton.csproj">
+    <BuildDependency Project="SingletonLib/SingletonLib.csproj" />
+  </Project>
+  <Project Path="SingletonLib/SingletonLib.csproj" />
+</Solution>
